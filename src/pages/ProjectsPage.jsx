@@ -15,27 +15,10 @@ const ProjectsPage = () => {
       liveLink: 'https://pepitasneaks.netlify.app/',
       repoLink: 'https://github.com/Aysports11'
     },
+  
    
     {
       id: 2,
-      title: 'Analytics Dashboard',
-      description: 'Real-time data visualization dashboard with interactive charts, reporting tools, and user management system.',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80',
-      tech: ['React', 'D3.js', 'Firebase', 'Tailwind CSS'],
-      liveLink: 'https://aysports11.github.io',
-      repoLink: 'https://github.com/Aysports11'
-    },
-    {
-      id: 3,
-      title: 'Portfolio Website',
-      description: 'Modern portfolio website showcasing projects and skills with clean design and smooth user experience.',
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80',
-      tech: ['React', 'React Router', 'CSS3'],
-      liveLink: '#',
-      repoLink: 'https://github.com/Aysports11'
-    },
-    {
-      id: 4,
       title: 'Matex Group',
       description: 'A fully build website for matex company.',
       image: 'WhatsApp Image 2026-03-25 at 11.55.19 AM.jpeg',
@@ -44,7 +27,7 @@ const ProjectsPage = () => {
       repoLink: 'https://matexcompany.netlify.app/'
     },
    {
-      id: 1,
+      id: 3,
       title: 'E-Commerce Platform',
       description: 'Full-featured online shopping platform with payment integration, user authentication, admin dashboard, and inventory management.',
       image: 'Screenshot_20260325_120345.jpg.jpeg',

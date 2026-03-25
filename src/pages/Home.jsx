@@ -311,7 +311,7 @@ const Home = () => {
 
             <div className="project-card">
               <div className="project-image">
-                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80" alt="Portfolio" />
+                <img src="Screenshot_20260325_134947.jpg.jpeg" alt="Portfolio" />
               </div>
               <div className="project-content">
                 <h3>Portfolio Website</h3>
@@ -324,7 +324,7 @@ const Home = () => {
                   <a href="#" target="_blank" rel="noopener noreferrer">
                     <ExternalLink /> Live Demo
                   </a>
-                  <a href="https://github.com/Aysports11" target="_blank" rel="noopener noreferrer">
+                  <a href="https://ayojoyportfolio.vercel.app/" target="_blank" rel="noopener noreferrer">
                     <Github /> Code
                   </a>
                 </div>
