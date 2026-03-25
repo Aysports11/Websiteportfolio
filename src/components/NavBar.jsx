@@ -10,6 +10,7 @@ const ChevronDown = () => (
 const Navbar = () => {
   const location = useLocation()
   const [isDropdownOpen, setIsDropdownOpen] = useState(false)
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
 
   const isActive = (path) => location.pathname === path
 
@@ -19,12 +20,11 @@ const Navbar = () => {
       element.scrollIntoView({ behavior: 'smooth' })
     }
     setIsDropdownOpen(false)
+    setIsMobileMenuOpen(false)
   }
 
   const handleNavClick = (e, sectionId) => {
-    if (location.pathname !== '/') {
-      return
-    }
+    if (location.pathname !== '/') return
     e.preventDefault()
     scrollToSection(sectionId)
   }
@@ -36,13 +36,24 @@ const Navbar = () => {
         <Link 
           to="/" 
           className="logo" 
-          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          onClick={() => {
+            window.scrollTo({ top: 0, behavior: 'smooth' })
+            setIsMobileMenuOpen(false)
+          }}
         >
           AYO<span>JOY</span>
         </Link>
 
-        {/* Navigation */}
-        <div className="nav-menu">
+        {/* Hamburger for Mobile */}
+        <button
+          className="mobile-toggle"
+          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+        >
+          ☰
+        </button>
+
+        {/* Navigation Menu */}
+        <div className={`nav-menu ${isMobileMenuOpen ? 'mobile-open' : ''}`}>
           <Link 
             to="/" 
             className={isActive('/') ? 'active' : ''} 
@@ -86,7 +97,6 @@ const Navbar = () => {
                   Contact
                 </Link>
 
-                {/* ✅ Resume Download */}
                 <a
                   href="Ayo_Joy_Ojo_Resume (1).pdf"
                   download="Ayo_Joy_Ojo_Resume(1).pdf"
